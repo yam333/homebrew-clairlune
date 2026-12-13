@@ -5,8 +5,7 @@ cask "clairlune" do
   sha256 arm:   "c0eb6c20e2d83deda2d858c51d22eaaf8294a8fd95aa7b984143cac40a21dd3c",
          intel: "14cd09aebe93904638a8dad28e476cdbe4792097f2783f60d5a964f81aba9300"
 
-  url "https://github.com/yam333/Clairlune/releases/download/v#{version}/Clairlune_#{version}_#{arch}.dmg",
-      verified: "github.com/yam333/Clairlune/"
+  url "https://github.com/yam333/Clairlune/releases/download/v#{version}/Clairlune_#{version}_#{arch}.dmg"
   name "Clairlune"
   desc "Procedural, animated ASCII-art desktop wallpapers"
   homepage "https://yam333.github.io/Clairlune/"
