@@ -1,9 +1,9 @@
 cask "clairlune" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.40.0"
-  sha256 arm:   "e21d26e7005de456a0fdccfff23d7a28ee53e1ecb37e5d4dfff61ca1ade7e844",
-         intel: "0dc99c569d8e3ed92df9a86067c58a705df35ef7497cc29f585b8b399c2fbd81"
+  version "0.40.1"
+  sha256 arm:   "b40f88447e84ef04215c0e194c47e056f0964e7140d79b181ca5452dfbc97819",
+         intel: "fb28592cb5e507217bb784f5b69d77289a504bf51c124772b83b52bee08a7f29"
 
   url "https://github.com/yam333/Clairlune/releases/download/v#{version}/Clairlune_#{version}_#{arch}.dmg"
   name "Clairlune"
