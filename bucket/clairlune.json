@@ -1,5 +1,5 @@
 {
-    "version": "0.39.0",
+    "version": "0.40.0",
     "description": "Procedural, animated ASCII-art desktop wallpapers",
     "homepage": "https://yam333.github.io/Clairlune/",
     "license": {
@@ -9,8 +9,8 @@
     "notes": "Clairlune runs in the notification area (the square over a circle).",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/yam333/Clairlune/releases/download/v0.39.0/clairlune_0.39.0_x64-portable.zip",
-            "hash": "505ff4e3ca8199b24ab3bc76990171236e28f1b35724614b9254a565d6fa8f35"
+            "url": "https://github.com/yam333/Clairlune/releases/download/v0.40.0/clairlune_0.40.0_x64-portable.zip",
+            "hash": "ca49a2f957922ac8b35e4a6fd73f586b5b65201a6cc1fea2870b4d25f2b1b72d"
         }
     },
     "bin": "clairlune.exe",
